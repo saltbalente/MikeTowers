@@ -301,7 +301,7 @@ function loadFAQSection() {
 
 // WhatsApp Functions
 function sendWhatsApp(name, service, message) {
-    const phone = "17864805532";
+    const phone = "17792617946";
     const text = `Hola, soy ${name}. Estoy interesado en ${service}. ${message}`;
     const url = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
     
